@@ -5,7 +5,7 @@ except ValueError:
     raise SystemExit(1)
 
 if jami_daqiqa < 0:
-    print("Xato: daqiqalar soni manfiy bo‘lishi mumkin emas.")
+    print("Xato: daqiqalar soni manfiy bolishi mumkin emas.")
     raise SystemExit(1)
 
 soat = jami_daqiqa // 60
