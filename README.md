@@ -2,4 +2,5 @@
 
 Jami daqiqalarni soat va qolgan daqiqalarga ajratadi.
 
-Ishga tushirish: py .\02_daqiqalar.py
+Python dasturini ishga tushirish: py .\02_daqiqalar.py
+Flowgorithm dasturida oching: 02_daqiqalar.fprg
