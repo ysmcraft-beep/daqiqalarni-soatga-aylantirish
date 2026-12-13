@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="02_daqiqalar"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Daqiqalarni soat va daqiqaga aylantirish"/>
+        <attribute name="saved" value="2026-12-13 23:10:00 "/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jami, soat, daqiqa" type="Integer" array="False" size=""/>
+            <output expression="&quot;Umumiy daqiqalarni kiriting:&quot;" newline="True"/>
+            <input variable="jami"/>
+            <assign variable="daqiqa" expression="jami % 60"/>
+            <assign variable="soat" expression="(jami - daqiqa) / 60"/>
+            <output expression="soat &amp; &quot; soat &quot; &amp; daqiqa &amp; &quot; daqiqa&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
